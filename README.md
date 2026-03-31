@@ -19,8 +19,8 @@ Siga o passo a passo abaixo para criar um ambiente virtual, instalar as dependê
 ### 1. Clone o repositório (Opcional)
 Se você ainda não baixou os arquivos, clone este repositório:
 ```bash
-git clone https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git
-cd NOME_DO_REPOSITORIO
+git clone https://github.com/ADSantos26/Calculo_numerico.git
+cd Calculo_numerico
 ```
 
 ### 2. Crie o Ambiente Virtual (.venv)
@@ -62,7 +62,3 @@ Ao rodar o script, o programa executará o cálculo numérico e abrirá três ja
 3. Comportamento da solução considerando os efeitos inerciais ($Re \neq 0$) e seu desvio em relação ao regime de Stokes.
 
 Além de serem exibidos na tela, os gráficos serão automaticamente salvos na mesma pasta do projeto no formato `.png` (`analise_1_stokes.png`, `analise_2_erros_h.png` e `analise_3_inercial.png`).
-
-## Observação
-
-Substitua `https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git` pelo link real do seu repositório no GitHub.
